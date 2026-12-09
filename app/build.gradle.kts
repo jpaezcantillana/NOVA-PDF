@@ -7,6 +7,7 @@ plugins {
 android {
     namespace = "com.novapdf.app"
     compileSdk = 37
+    compileSdkMinor = 1
 
     defaultConfig {
         applicationId = "com.novapdf.app"
