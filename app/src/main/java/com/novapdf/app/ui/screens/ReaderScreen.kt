@@ -37,6 +37,7 @@ import androidx.compose.material3.Button
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
+import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Surface
@@ -148,7 +149,7 @@ fun ReaderScreen(
                     IconButton(onClick = { noteVisible = true }) { Icon(Icons.Default.NoteAdd, contentDescription = stringResource(R.string.add_note)) }
                     IconButton(onClick = { onShare(currentDocument) }) { Icon(Icons.Default.Share, contentDescription = stringResource(R.string.share_pdf)) }
                 }
-                Divider(color = MaterialTheme.colorScheme.outline.copy(alpha = 0.35f))
+                HorizontalDivider(color = MaterialTheme.colorScheme.outline.copy(alpha = 0.35f))
             }
         }
 
@@ -325,7 +326,7 @@ private fun NoteDialog(
                 Text(stringResource(R.string.notes_private), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 OutlinedTextField(value = noteText, onValueChange = onTextChange, label = { Text(stringResource(R.string.new_note_page)) }, minLines = 2)
                 if (notes.isNotEmpty()) {
-                    Divider()
+                    HorizontalDivider()
                     notes.take(8).forEach { note ->
                         Row(verticalAlignment = Alignment.CenterVertically) {
                             Column(Modifier.weight(1f)) {
