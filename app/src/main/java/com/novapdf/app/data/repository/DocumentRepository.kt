@@ -12,7 +12,7 @@ import android.net.Uri
 import androidx.core.content.FileProvider
 import android.os.Build
 import android.provider.OpenableColumns
-import androidx.annotation.SuppressLint
+import android.annotation.SuppressLint
 import com.novapdf.app.core.pdf.PdfRenderEngine
 import com.novapdf.app.core.pdf.SearchHit
 import com.novapdf.app.data.database.AppDao
