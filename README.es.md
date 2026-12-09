@@ -25,7 +25,7 @@
 
 Este repositorio contiene una primera versión con la estructura y las funciones indicadas arriba. **Todavía no implementa todos los requisitos de la especificación original**. En esta versión no están disponibles el lápiz, resaltado y otras anotaciones visuales, la inserción de anotaciones dentro del PDF, OCR, escáner con cámara, unión/división/compresión, reorganización de páginas, edición de formularios, firmas ni edición avanzada. La aplicación no presenta estas funciones como herramientas operativas.
 
-El proyecto no se ha compilado ni probado en un dispositivo Android físico desde el entorno actual. Antes de publicar una versión, debe completarse la compilación y la validación en emulador y dispositivo.
+Se verificaron la compilación del APK de depuración y las pruebas unitarias. La aplicación todavía no se ha validado en un emulador ni en un dispositivo Android físico; haz esa comprobación antes de publicar una versión.
 
 ## Tecnologías
 
@@ -42,8 +42,8 @@ El proyecto no se ha compilado ni probado en un dispositivo Android físico desd
 ## Requisitos
 
 - Android Studio compatible con el Android Gradle Plugin configurado en el proyecto.
-- JDK 17.
-- Android SDK Platform 37.
+- JDK 17 o posterior.
+- Android SDK Platform 37.1.
 - Android 8.0 (API 26) o posterior.
 - Conexión a Internet para la primera sincronización de Gradle y descarga de dependencias.
 
@@ -51,7 +51,7 @@ El proyecto no se ha compilado ni probado en un dispositivo Android físico desd
 
 1. Clona o descarga el repositorio.
 2. Abre en Android Studio la carpeta `NovaPDF`, que contiene `settings.gradle.kts`.
-3. Instala Android SDK Platform 37 si el IDE lo solicita.
+3. Instala Android SDK Platform 37.1 si el IDE lo solicita.
 4. Espera a que termine la sincronización de Gradle.
 5. Ejecuta la configuración `app` en un emulador o dispositivo Android conectado.
 
