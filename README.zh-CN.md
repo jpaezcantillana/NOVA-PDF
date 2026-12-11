@@ -1,5 +1,9 @@
 # NOVA PDF 安卓版
 
+<div align="center">
+  <img src="assets/cover.png" width="100%" alt="Portada del proyecto">
+</div>
+
 **NOVA PDF** 是一款使用 Kotlin 和 Jetpack Compose 开发的 Android 离线优先 PDF 阅读器和文档库。用户可以直接在设备上打开、阅读、整理 PDF、添加书签并跟踪阅读进度，无需注册账户，也不会将文档上传到云端。
 
 **其他语言：** [English](README.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [Português](README.pt.md) · [বাংলা](README.bn.md) · [Русский](README.ru.md) · [اردو](README.ur.md) · [Bahasa Indonesia](README.id.md)
