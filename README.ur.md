@@ -1,5 +1,9 @@
 # Android کے لیے NOVA PDF
 
+<div align="center">
+  <img src="assets/cover.png" width="100%" alt="Portada del proyecto">
+</div>
+
 **NOVA PDF** Kotlin اور Jetpack Compose سے تیار کردہ Android PDF ریڈر اور دستاویزات کی مقامی لائبریری ہے۔ یہ آف لائن استعمال کو ترجیح دیتا ہے: آپ بغیر اکاؤنٹ بنائے یا فائلیں کلاؤڈ پر بھیجے اپنے آلے پر PDF کھول، پڑھ اور منظم کر سکتے ہیں۔
 
 **دیگر زبانیں:** [English](README.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [Português](README.pt.md) · [বাংলা](README.bn.md) · [Русский](README.ru.md) · [Bahasa Indonesia](README.id.md)
