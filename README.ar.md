@@ -1,5 +1,9 @@
 # NOVA PDF لنظام Android
 
+<div align="center">
+  <img src="assets/cover.png" width="100%" alt="Portada del proyecto">
+</div>
+
 **NOVA PDF** قارئ PDF ومكتبة مستندات لنظام Android، مطوّر باستخدام Kotlin وJetpack Compose. يعطي الأولوية للعمل دون اتصال، ويتيح فتح ملفات PDF وقراءتها وتنظيمها وإضافة إشارات مرجعية على الجهاز مباشرةً، دون حساب أو رفع المستندات إلى السحابة.
 
 **لغات أخرى:** [English](README.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · [Français](README.fr.md) · [Português](README.pt.md) · [বাংলা](README.bn.md) · [Русский](README.ru.md) · [اردو](README.ur.md) · [Bahasa Indonesia](README.id.md)
