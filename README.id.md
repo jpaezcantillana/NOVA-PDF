@@ -1,5 +1,9 @@
 # NOVA PDF untuk Android
 
+<div align="center">
+  <img src="assets/cover.png" width="100%" alt="Portada del proyecto">
+</div>
+
 **NOVA PDF** adalah pembaca PDF dan pustaka dokumen Android yang dibuat dengan Kotlin dan Jetpack Compose. Aplikasi ini mengutamakan penggunaan offline: pengguna dapat membuka, membaca, mengatur, dan memberi penanda pada PDF langsung di perangkat tanpa akun dan tanpa mengunggah dokumen ke cloud.
 
 **Bahasa lain:** [English](README.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [Português](README.pt.md) · [বাংলা](README.bn.md) · [Русский](README.ru.md) · [اردو](README.ur.md)
